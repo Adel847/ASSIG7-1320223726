@@ -1,0 +1,251 @@
+/* =========================
+   Google Font
+========================= */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8f9fa;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+/* =========================
+   Navbar
+========================= */
+
+.navbar {
+    background: #212529 !important;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ffc107 !important;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 15px;
+    transition: .3s;
+}
+
+.nav-link:hover {
+    color: #ffc107 !important;
+}
+
+/* =========================
+   Carousel
+========================= */
+
+.carousel-item img {
+    height: 100vh;
+    object-fit: cover;
+    filter: brightness(55%);
+}
+
+.carousel-caption {
+    bottom: 35%;
+}
+
+.carousel-caption h1 {
+    font-size: 55px;
+    font-weight: bold;
+}
+
+.carousel-caption p {
+    font-size: 22px;
+}
+
+/* =========================
+   Sections
+========================= */
+
+section {
+    padding: 90px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 40px;
+    font-weight: bold;
+    color: #212529;
+}
+
+/* =========================
+   Cards
+========================= */
+
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: .4s;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .15);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-title {
+    font-weight: bold;
+}
+
+.card-text {
+    color: #666;
+}
+
+.btn-warning {
+    color: white;
+    font-weight: bold;
+}
+
+/* =========================
+   About
+========================= */
+
+.about img {
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .2);
+}
+
+.about h2 {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.about p {
+    line-height: 1.8;
+}
+
+/* =========================
+   Reservation Button
+========================= */
+
+.reserve-btn {
+    display: block;
+    margin: auto;
+    padding: 12px 35px;
+    font-size: 20px;
+}
+
+/* =========================
+   Modal
+========================= */
+
+.modal-header {
+    background: #212529;
+    color: white;
+}
+
+.form-control,
+.form-select {
+    border-radius: 8px;
+}
+
+.modal-footer .btn {
+    min-width: 100px;
+}
+
+/* =========================
+   Footer
+========================= */
+
+footer {
+    background: #212529;
+    color: white;
+    padding: 50px 0;
+}
+
+footer h4 {
+    color: #ffc107;
+    margin-bottom: 20px;
+}
+
+footer p,
+footer a {
+    color: #ddd;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #ffc107;
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media(max-width:992px) {
+
+    .carousel-caption {
+        bottom: 25%;
+    }
+
+    .carousel-caption h1 {
+        font-size: 38px;
+    }
+
+    .carousel-caption p {
+        font-size: 18px;
+    }
+
+    .section-title {
+        font-size: 32px;
+    }
+
+}
+
+@media(max-width:768px) {
+
+    .carousel-item img {
+        height: 70vh;
+    }
+
+    .carousel-caption h1 {
+        font-size: 28px;
+    }
+
+    .carousel-caption p {
+        font-size: 16px;
+    }
+
+    .navbar-brand {
+        font-size: 24px;
+    }
+
+    .card img {
+        height: 220px;
+    }
+
+}
+
+@media(max-width:576px) {
+
+    .carousel-item img {
+        height: 60vh;
+    }
+
+    .carousel-caption {
+        bottom: 15%;
+    }
+
+    .carousel-caption h1 {
+        font-size: 22px;
+    }
+
+    .carousel-caption p {
+        font-size: 14px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+}

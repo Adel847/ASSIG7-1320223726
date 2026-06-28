@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <link rel="stylesheet" href="Bootstrap.css">
+</head>
+
+<body>
+    <div class="uni-header-bar">
+        <!-- TODO 1: Navbar -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#">
+                    <!-- TODO: Add restaurant name/logo -->
+                    La Cuisine
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#restaurantNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="restaurantNav">
+                    <ul class="navbar-nav ms-auto">
+                        <!-- TODO: Add nav items: Home, Menu, About, Contact -->
+                        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                        <li class="nav-item">
+                            <!-- TODO: Add reservation button that triggers modal -->
+                            <a class="btn btn-success btn-sm ms-2" href="#" data-bs-toggle="modal"
+                                data-bs-target="#reservationModal">Reserve Table</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- TODO 2: Hero Carousel -->
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" id="home">
+            <div class="carousel-indicators">
+                <!-- TODO: Add 3 indicator buttons -->
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+            </div>
+            <div class="carousel-inner">
+                <!-- TODO: Add 3 carousel items with food images and captions -->
+                <div class="carousel-item active">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200&h=500&fit=crop"
+                        class="d-block w-100" alt="Restaurant Interior" style="height:500px;object-fit:cover;">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2 class="fw-bold">Welcome to La Cuisine</h2>
+                        <p>Experience fine dining at its best</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&h=500&fit=crop"
+                        class="d-block w-100" alt="Gourmet Food" style="height:500px;object-fit:cover;">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2 class="fw-bold">Exquisite Flavors</h2>
+                        <p>Crafted with passion by our world-class chefs</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1200&h=500&fit=crop"
+                        class="d-block w-100" alt="Restaurant Ambiance" style="height:500px;object-fit:cover;">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2 class="fw-bold">Perfect Ambiance</h2>
+                        <p>The ideal setting for every occasion</p>
+                    </div>
+                </div>
+            </div>
+            <!-- TODO: Add carousel controls (prev/next) -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+        <!-- TODO 3: Menu Section -->
+        <section id="menu" class="py-5">
+            <div class="container">
+                <h2 class="text-center fw-bold mb-2">Our Menu</h2>
+                <p class="text-center text-muted mb-5">Discover our chef's finest creations</p>
+
+                <div class="row g-4">
+                    <!-- TODO: Create 6 menu cards using col-lg-4 col-md-6 col-12 -->
+                    <!-- Each card should have: image, title, description, price, order button -->
+
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="card h-100 menu-card">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=250&fit=crop"
+                                class="card-img-top" alt="Salad" style="height:200px;object-fit:cover;">
+                            <div class="card-body">
+                                <h5 class="card-title">Mediterranean Salad</h5>
+                                <p class="card-text text-muted">Fresh greens, feta cheese, olives, and sun-dried
+                                    tomatoes with balsamic dressing.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="fw-bold text-success fs-5">$12.99</span>
+                                    <button class="btn btn-outline-success btn-sm">Order Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="card h-100 menu-card">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=250&fit=crop"
+                                class="card-img-top" alt="Pizza" style="height:200px;object-fit:cover;">
+                            <div class="card-body">
+                                <h5 class="card-title">Margherita Pizza</h5>
+                                <p class="card-text text-muted">Classic Italian pizza with fresh mozzarella, basil, and
+                                    our signature tomato sauce.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="fw-bold text-success fs-5">$16.99</span>
+                                    <button class="btn btn-outline-success btn-sm">Order Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="card h-100 menu-card">
+                            <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=400&h=250&fit=crop"
+                                class="card-img-top" alt="Steak" style="height:200px;object-fit:cover;">
+                            <div class="card-body">
+                                <h5 class="card-title">Grilled Ribeye Steak</h5>
+                                <p class="card-text text-muted">Premium aged beef, grilled to perfection with roasted
+                                    vegetables and herb butter.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="fw-bold text-success fs-5">$34.99</span>
+                                    <button class="btn btn-outline-success btn-sm">Order Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="card h-100 menu-card">
+                            <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=400&h=250&fit=crop"
+                                class="card-img-top" alt="Pasta" style="height:200px;object-fit:cover;">
+                            <div class="card-body">
+                                <h5 class="card-title">Truffle Pasta</h5>
+                                <p class="card-text text-muted">Handmade fettuccine with black truffle cream sauce and
+                                    parmesan shavings.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="fw-bold text-success fs-5">$22.99</span>
+                                    <button class="btn btn-outline-success btn-sm">Order Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="card h-100 menu-card">
+                            <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=400&h=250&fit=crop"
+                                class="card-img-top" alt="Salmon" style="height:200px;object-fit:cover;">
+                            <div class="card-body">
+                                <h5 class="card-title">Pan-Seared Salmon</h5>
+                                <p class="card-text text-muted">Atlantic salmon with lemon dill sauce, asparagus, and
+                                    quinoa pilaf.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="fw-bold text-success fs-5">$28.99</span>
+                                    <button class="btn btn-outline-success btn-sm">Order Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="card h-100 menu-card">
+                            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&h=250&fit=crop"
+                                class="card-img-top" alt="Dessert" style="height:200px;object-fit:cover;">
+                            <div class="card-body">
+                                <h5 class="card-title">Chocolate Lava Cake</h5>
+                                <p class="card-text text-muted">Rich chocolate cake with a molten center, served with
+                                    vanilla ice cream.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="fw-bold text-success fs-5">$10.99</span>
+                                    <button class="btn btn-outline-success btn-sm">Order Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- TODO 4: About Section -->
+        <section id="about" class="py-5 bg-light">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <!-- TODO: Image column (col-md-6) + Text column (col-md-6) -->
+                    <div class="col-md-6">
+                        <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=600&h=400&fit=crop"
+                            class="img-fluid rounded shadow" alt="Our Restaurant">
+                    </div>
+                    <div class="col-md-6">
+                        <h2 class="fw-bold mb-3">Our Story</h2>
+                        <p class="text-muted">Founded in 2015, La Cuisine has been serving exquisite dishes that blend
+                            traditional flavors with modern culinary techniques. Our head chef, with over 20 years of
+                            experience, creates each dish as a work of art.</p>
+                        <p class="text-muted">We source only the freshest, locally-grown ingredients and are committed
+                            to sustainable dining practices. Every meal at La Cuisine is an experience to remember.</p>
+                        <ul class="list-unstyled mt-3">
+                            <li class="mb-2"><span class="badge bg-success me-2">&#10003;</span> Fresh local ingredients
+                            </li>
+                            <li class="mb-2"><span class="badge bg-success me-2">&#10003;</span> Award-winning chef</li>
+                            <li class="mb-2"><span class="badge bg-success me-2">&#10003;</span> Cozy atmosphere</li>
+                            <li class="mb-2"><span class="badge bg-success me-2">&#10003;</span> Private dining
+                                available</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TODO 5: Reservation Modal -->
+        <section class="py-5 text-center" id="contact">
+            <div class="container">
+                <h2 class="fw-bold mb-3">Make a Reservation</h2>
+                <p class="text-muted mb-4">Book your table for an unforgettable dining experience</p>
+                <button class="btn btn-success btn-lg" data-bs-toggle="modal" data-bs-target="#reservationModal">
+                    Reserve a Table
+                </button>
+            </div>
+        </section>
+
+        <!-- Modal -->
+        <div class="modal fade" id="reservationModal" tabindex="-1">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Table Reservation</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <!-- TODO: Create a reservation form with Bootstrap form controls -->
+                        <form>
+                            <div class="mb-3">
+                                <label class="form-label">Full Name</label>
+                                <input type="text" class="form-control" placeholder="Enter your name" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control" placeholder="name@example.com" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Phone</label>
+                                <input type="tel" class="form-control" placeholder="+970 xxx xxx xxx">
+                            </div>
+                            <div class="row mb-3">
+                                <div class="col-md-6">
+                                    <label class="form-label">Date</label>
+                                    <input type="date" class="form-control" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Time</label>
+                                    <input type="time" class="form-control" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Number of Guests</label>
+                                <select class="form-select">
+                                    <option>1 Guest</option>
+                                    <option>2 Guests</option>
+                                    <option selected>3-4 Guests</option>
+                                    <option>5-6 Guests</option>
+                                    <option>7+ Guests</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Special Requests</label>
+                                <textarea class="form-control" rows="3"
+                                    placeholder="Any dietary restrictions or special occasions?"></textarea>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                        <button type="button" class="btn btn-success">Confirm Reservation</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TODO 6: Footer -->
+        <footer class="site-footer bg-dark text-light py-5">
+            <div class="container">
+                <div class="row g-4">
+                    <!-- TODO: 3 columns - Location, Hours, Social Links -->
+                    <div class="col-lg-4 col-md-6">
+                        <h5 class="text-success mb-3">Location</h5>
+                        <p class="text-muted">123 Gourmet Street<br>Gaza City, Palestine</p>
+                        <p class="text-muted">Phone: +970 8 123 4567<br>Email: <a href="/cdn-cgi/l/email-protection"
+                                class="__cf_email__"
+                                data-cfemail="076e696168476b6664726e746e69622964686a">[email&#160;protected]</a></p>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <h5 class="text-success mb-3">Opening Hours</h5>
+                        <ul class="list-unstyled text-muted">
+                            <li class="mb-1">Monday - Friday: 11:00 AM - 10:00 PM</li>
+                            <li class="mb-1">Saturday: 10:00 AM - 11:00 PM</li>
+                            <li class="mb-1">Sunday: 10:00 AM - 9:00 PM</li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-4 col-md-12">
+                        <h5 class="text-success mb-3">Follow Us</h5>
+                        <p class="text-muted">Stay connected for updates and special offers</p>
+                        <div class="d-flex gap-2">
+                            <a href="#" class="btn btn-outline-success btn-sm">Facebook</a>
+                            <a href="#" class="btn btn-outline-success btn-sm">Instagram</a>
+                            <a href="#" class="btn btn-outline-success btn-sm">Twitter</a>
+                        </div>
+                    </div>
+                </div>
+                <hr class="border-secondary mt-4">
+                <p class="text-center text-muted mb-0">&copy; 2026 La Cuisine. All rights reserved. | Al-Aqsa University
+                    - Web Development 1</p>
+            </div>
+        </footer>
+
+        <!-- Bootstrap JS -->
+        <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        <script defer
+            src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447"
+            integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ=="
+            data-cf-beacon='{"version":"2024.11.0","token":"a1dabd9b83e64f32bc03a4b3ded9fb02","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+            crossorigin="anonymous"></script>
+</body>
+
+</html>
